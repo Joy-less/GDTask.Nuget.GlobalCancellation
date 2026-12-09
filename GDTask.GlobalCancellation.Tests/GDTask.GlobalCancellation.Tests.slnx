@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="ExportDebug" />
+    <BuildType Name="ExportRelease" />
+  </Configurations>
+  <Project Path="../GDTask.GlobalCancellation/GDTask.GlobalCancellation.csproj">
+    <BuildType Project="Debug" />
+  </Project>
+  <Project Path="GDTask.GlobalCancellation.Tests.csproj" />
+</Solution>
